@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","829","verifyProjectFieldsAfterCreate","Surefire suite","2027-01-01","passed","2027-01-01","tests.api.ProjectApiTest","Surefire test","tests.api.ProjectApiTest","verifyProjectFieldsAfterCreate"
+"Create and remove project","71991","createAndRemoveProject","Surefire suite","2027-01-01","failed","2027-01-01","tests.ui.ProjectUiTest","Surefire test","tests.ui.ProjectUiTest","createAndRemoveProject"
+"Validation when creating project without name","11361","createProjectValidation","Surefire suite","2027-01-01","passed","2027-01-01","tests.ui.ProjectUiTest","Surefire test","tests.ui.ProjectUiTest","createProjectValidation"
+"","776","createAndRemoveProject","Surefire suite","2027-01-01","passed","2027-01-01","tests.api.ProjectApiTest","Surefire test","tests.api.ProjectApiTest","createAndRemoveProject"
+"Create test case in UI","75137","createCaseUi","Surefire suite","2027-01-01","failed","2027-01-01","tests.ui.CaseUiTest","Surefire test","tests.ui.CaseUiTest","createCaseUi"
+"","852","addCaseToProject","Surefire suite","2027-01-01","passed","2027-01-01","tests.api.CaseApiTest","Surefire test","tests.api.CaseApiTest","addCaseToProject"
+"","361","createProjectMissingTitle","Surefire suite","2027-01-01","passed","2027-01-01","tests.api.ProjectApiTest","Surefire test","tests.api.ProjectApiTest","createProjectMissingTitle"
